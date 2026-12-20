@@ -1,196 +1,193 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Login — VortexAuth</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<title>Login | VortexAuth</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ min-height:100vh;
+ background:#090711;
+ color:#f5f3ff;
+ font-family:Arial,sans-serif;
+ display:flex;
+ flex-direction:column;
 }
-
-body {
-    min-height: 100vh;
-    background: #09080f;
-    color: white;
-    font-family: Inter, sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
+nav{
+ height:75px;
+ padding:0 7%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid #302344;
+ background:#100c19;
 }
-
-.glow {
-    position: fixed;
-    width: 450px;
-    height: 450px;
-    background: #873dff;
-    filter: blur(180px);
-    opacity: .17;
-    z-index: -1;
+.logo{font-size:24px;font-weight:800;color:#a78bfa;text-decoration:none}
+nav a{color:#c9c1d8;text-decoration:none}
+nav .links{display:flex;gap:22px}
+nav a:hover{color:#a78bfa}
+main{
+ flex:1;
+ display:grid;
+ place-items:center;
+ padding:45px 20px;
 }
-
-.container {
-    width: 100%;
-    max-width: 420px;
+.login-card{
+ width:100%;
+ max-width:440px;
+ background:#120e1d;
+ border:1px solid #302344;
+ border-radius:20px;
+ padding:38px;
+ box-shadow:0 20px 70px #0006;
 }
-
-.logo {
-    text-align: center;
-    font-size: 23px;
-    font-weight: 900;
-    letter-spacing: -1px;
-    margin-bottom: 35px;
+.tag{
+ color:#a78bfa;
+ font-size:12px;
+ letter-spacing:2px;
+ font-weight:bold;
 }
-
-.logo span { color: #a66bff; }
-
-.card {
-    background: #100e18;
-    border: 1px solid #ffffff15;
-    border-radius: 16px;
-    padding: 35px;
-    box-shadow: 0 25px 80px #0008;
+h1{font-size:32px;margin:15px 0 10px}
+.subtitle{color:#aaa2ba;line-height:1.6;margin-bottom:28px}
+label{display:block;margin:18px 0 9px;font-size:14px}
+input{
+ width:100%;
+ padding:14px;
+ border-radius:9px;
+ border:1px solid #382a4e;
+ background:#0c0913;
+ color:white;
+ outline:none;
 }
-
-h1 {
-    font-size: 25px;
-    letter-spacing: -1px;
+input:focus{border-color:#a78bfa}
+.password-wrap{position:relative}
+.password-wrap input{padding-right:65px}
+.toggle{
+ position:absolute;
+ right:12px;
+ top:50%;
+ transform:translateY(-50%);
+ background:none;
+ border:0;
+ color:#a78bfa;
+ cursor:pointer;
 }
-
-.subtitle {
-    color: #898398;
-    font-size: 12px;
-    margin-top: 10px;
-    margin-bottom: 30px;
-    line-height: 1.7;
+.options{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin:18px 0;
+ font-size:13px;
+ color:#aaa2ba;
 }
-
-label {
-    display: block;
-    color: #aaa2b7;
-    font-size: 11px;
-    margin-bottom: 9px;
+.options a,.bottom a{color:#a78bfa;text-decoration:none}
+button.submit{
+ width:100%;
+ padding:15px;
+ border:0;
+ border-radius:9px;
+ background:#8b5cf6;
+ color:white;
+ font-weight:bold;
+ cursor:pointer;
+ font-size:15px;
 }
-
-input {
-    width: 100%;
-    background: #171320;
-    border: 1px solid #ffffff15;
-    padding: 14px;
-    border-radius: 8px;
-    color: white;
-    outline: none;
-    font-size: 12px;
-    margin-bottom: 22px;
+button.submit:hover{background:#7c3aed}
+.message{
+ display:none;
+ margin-top:17px;
+ padding:12px;
+ border-radius:8px;
+ background:#291c36;
+ color:#d8c9ff;
+ font-size:13px;
+ line-height:1.5;
 }
-
-input:focus {
-    border-color: #934dff;
-    box-shadow: 0 0 15px #873dff20;
+.bottom{
+ text-align:center;
+ margin-top:25px;
+ color:#aaa2ba;
+ font-size:14px;
 }
-
-button {
-    width: 100%;
-    padding: 14px;
-    background: linear-gradient(135deg,#a66bff,#7130e8);
-    border: none;
-    border-radius: 8px;
-    color: white;
-    font-weight: 700;
-    font-size: 12px;
-    cursor: pointer;
-    transition: .3s;
+footer{
+ padding:25px;
+ text-align:center;
+ border-top:1px solid #302344;
+ color:#827991;
+ font-size:13px;
 }
-
-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 25px #873dff50;
-}
-
-.message {
-    color: #ff9b9b;
-    font-size: 11px;
-    margin-top: 15px;
-    text-align: center;
-    display: none;
-}
-
-.register {
-    text-align: center;
-    margin-top: 25px;
-    color: #898398;
-    font-size: 11px;
-}
-
-.register a {
-    color: #b68aff;
-    text-decoration: none;
-}
-
-.back {
-    display: block;
-    text-align: center;
-    margin-top: 25px;
-    color: #777180;
-    text-decoration: none;
-    font-size: 11px;
+@media(max-width:550px){
+ nav{height:auto;padding:20px;gap:15px;flex-wrap:wrap}
+ nav .links{gap:13px;flex-wrap:wrap}
+ .login-card{padding:26px 20px}
 }
 </style>
 </head>
-
 <body>
 
-<div class="glow"></div>
+<nav>
+<a class="logo" href="index.html">VortexAuth</a>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="docs.html">Docs</a>
+<a href="pricing.html">Pricing</a>
+<a href="register.html">Register</a>
+</div>
+</nav>
 
-<div class="container">
+<main>
+<div class="login-card">
+<span class="tag">WELCOME BACK</span>
+<h1>Sign in</h1>
+<p class="subtitle">Access your VortexAuth developer dashboard.</p>
 
-    <div class="logo">VORTEX<span>AUTH</span></div>
+<form id="loginForm">
+<label for="email">Email address</label>
+<input id="email" type="email" placeholder="you@example.com" required>
 
-    <div class="card">
-        <h1>Welcome back.</h1>
-
-        <p class="subtitle">
-            Sign in to access your VortexAuth developer workspace.
-        </p>
-
-        <form id="loginForm">
-            <label for="email">Email Address</label>
-            <input id="email" type="email" placeholder="you@example.com" required>
-
-            <label for="password">Password</label>
-            <input id="password" type="password" placeholder="Enter your password" required>
-
-            <button type="submit">Sign In →</button>
-
-            <div class="message" id="message">
-                Authentication backend is not connected yet.
-            </div>
-        </form>
-
-        <div class="register">
-            Don't have an account?
-            <a href="register.html">Create one</a>
-        </div>
-    </div>
-
-    <a class="back" href="index.html">← Back to homepage</a>
-
+<label for="password">Password</label>
+<div class="password-wrap">
+<input id="password" type="password" placeholder="Enter your password" required>
+<button class="toggle" type="button" id="togglePassword">Show</button>
 </div>
 
-<script>
-document.getElementById("loginForm").addEventListener("submit", function(e) {
-    e.preventDefault();
+<div class="options">
+<label style="margin:0"><input type="checkbox" style="width:auto"> Remember me</label>
+<a href="register.html">Create account</a>
+</div>
 
-    const message = document.getElementById("message");
-    message.style.display = "block";
+<button class="submit" type="submit">Sign In →</button>
+<div class="message" id="message">
+The authentication backend is not connected yet. This is a frontend demonstration only.
+</div>
+</form>
+
+<div class="bottom">
+Don't have an account? <a href="register.html">Sign up</a>
+</div>
+</div>
+</main>
+
+<footer>© 2026 VortexAuth. All rights reserved.</footer>
+
+<script>
+const password = document.getElementById("password");
+const toggle = document.getElementById("togglePassword");
+
+toggle.addEventListener("click",()=>{
+ const visible = password.type === "text";
+ password.type = visible ? "password" : "text";
+ toggle.textContent = visible ? "Show" : "Hide";
+});
+
+document.getElementById("loginForm").addEventListener("submit",(event)=>{
+ event.preventDefault();
+ document.getElementById("message").style.display="block";
 });
 </script>
 
 </body>
 </html>
+```
