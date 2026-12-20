@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — VortexAuth</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    background:#09080f;
+    color:white;
+    font-family:Inter,sans-serif;
+}
+
+nav{
+    height:75px;
+    padding:0 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #ffffff12;
+}
+
+.logo{font-size:20px;font-weight:900}
+.logo span{color:#a66bff}
+
+nav a{
+    color:#aaa0b8;
+    text-decoration:none;
+    font-size:12px;
+}
+
+.hero{
+    text-align:center;
+    padding:90px 20px 55px;
+}
+
+.tag{
+    color:#b68aff;
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+h1{
+    font-size:clamp(38px,6vw,65px);
+    letter-spacing:-3px;
+    margin:20px 0;
+}
+
+h1 span{color:#a66bff}
+
+.hero p{
+    color:#898398;
+    font-size:13px;
+    line-height:1.8;
+}
+
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1050px;
+    margin:30px auto 110px;
+    padding:0 20px;
+}
+
+.card{
+    background:#100e18;
+    border:1px solid #ffffff15;
+    border-radius:14px;
+    padding:30px;
+    transition:.3s;
+}
+
+.card:hover{transform:translateY(-6px)}
+
+.featured{
+    border-color:#934dff;
+    box-shadow:0 0 40px #873dff15;
+}
+
+.card h3{font-size:16px}
+
+.price{
+    font-size:37px;
+    font-weight:800;
+    margin:22px 0 8px;
+}
+
+.price span{
+    font-size:12px;
+    color:#898398;
+    font-weight:400;
+}
+
+.description{
+    color:#898398;
+    font-size:11px;
+    margin-bottom:25px;
+}
+
+ul{list-style:none}
+
+li{
+    color:#aaa2b7;
+    font-size:12px;
+    padding:11px 0;
+    border-bottom:1px solid #ffffff0b;
+}
+
+li::before{
+    content:"✓";
+    color:#a66bff;
+    margin-right:10px;
+}
+
+button{
+    width:100%;
+    margin-top:28px;
+    padding:13px;
+    border:1px solid #ffffff20;
+    background:#ffffff08;
+    color:white;
+    border-radius:8px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.featured button{
+    background:#873dff;
+    border:none;
+}
+
+button:hover{opacity:.8}
+
+.notice{
+    color:#898398;
+    text-align:center;
+    font-size:11px;
+    padding:0 20px 60px;
+}
+
+footer{
+    border-top:1px solid #ffffff12;
+    padding:30px;
+    text-align:center;
+    color:#777180;
+    font-size:11px;
+}
+
+@media(max-width:750px){
+    .pricing{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">VORTEX<span>AUTH</span></div>
+    <a href="index.html">← Back to Home</a>
+</nav>
+
+<section class="hero">
+    <div class="tag">SIMPLE & TRANSPARENT</div>
+    <h1>Choose your <span>plan.</span></h1>
+    <p>Flexible plans designed for developers and projects of every size.</p>
+</section>
+
+<section class="pricing">
+
+<div class="card">
+    <h3>Free</h3>
+    <div class="price">$0 <span>/ month</span></div>
+    <p class="description">Perfect for getting started.</p>
+    <ul>
+        <li>1 Project</li>
+        <li>Basic dashboard</li>
+        <li>Documentation access</li>
+        <li>Community support</li>
+    </ul>
+    <button onclick="choosePlan('Free')">Get Started</button>
+</div>
+
+<div class="card featured">
+    <h3>Pro</h3>
+    <div class="price">$9 <span>/ month</span></div>
+    <p class="description">For growing developers.</p>
+    <ul>
+        <li>10 Projects</li>
+        <li>Advanced dashboard</li>
+        <li>Script version management</li>
+        <li>Priority support</li>
+    </ul>
+    <button onclick="choosePlan('Pro')">Coming Soon</button>
+</div>
+
+<div class="card">
+    <h3>Enterprise</h3>
+    <div class="price">Custom</div>
+    <p class="description">For larger development teams.</p>
+    <ul>
+        <li>Custom project limits</li>
+        <li>Advanced configuration</li>
+        <li>Team management</li>
+        <li>Dedicated support</li>
+    </ul>
+    <button onclick="choosePlan('Enterprise')">Contact Us</button>
+</div>
+
+</section>
+
+<div class="notice">
+    Pricing is illustrative. Plans and payments are not currently active.
+</div>
+
+<footer>
+    © 2026 VortexAuth. All rights reserved.
+</footer>
+
+<script>
+function choosePlan(plan){
+    if(plan==="Free"){
+        window.location.href="register.html";
+    }else{
+        alert(plan+" plans are coming soon!");
+    }
+}
+</script>
+
+</body>
+</html>
