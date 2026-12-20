@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Status — VortexAuth</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#09080f;color:white;font-family:Inter,sans-serif}
+nav{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.logo{font-size:20px;font-weight:900}.logo span{color:#a66bff}
+nav a{color:#aaa0b8;text-decoration:none;font-size:12px}
+main{max-width:850px;margin:80px auto;padding:0 22px}
+.badge{display:inline-block;background:#75d9a015;color:#75d9a0;padding:9px 14px;border-radius:20px;font-size:11px}
+h1{font-size:40px;letter-spacing:-2px;margin:22px 0 12px}
+.subtitle{color:#898398;font-size:13px;line-height:1.8}
+.panel{background:#100e18;border:1px solid #ffffff12;border-radius:13px;padding:25px;margin-top:30px}
+.panel h2{font-size:15px;margin-bottom:22px}
+.service{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-top:1px solid #ffffff0d}
+.service h3{font-size:13px}
+.service p{font-size:10px;color:#777180;margin-top:6px}
+.status{font-size:10px;color:#75d9a0;background:#75d9a015;padding:8px 12px;border-radius:20px}
+.info{margin-top:20px;color:#777180;font-size:11px}
+footer{margin-top:100px;padding:30px;text-align:center;border-top:1px solid #ffffff12;color:#777180;font-size:11px}
+@media(max-width:600px){h1{font-size:32px}.service{gap:10px}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">VORTEX<span>AUTH</span></div>
+<a href="index.html">← Back to Home</a>
+</nav>
+
+<main>
+<div class="badge">● DEMO STATUS PAGE</div>
+<h1>System Status.</h1>
+<p class="subtitle">Monitor the VortexAuth platform and its services.</p>
+
+<div class="panel">
+<h2>Platform Services</h2>
+
+<div class="service">
+<div><h3>Website</h3><p>Landing page and documentation</p></div>
+<span class="status">Demo</span>
+</div>
+
+<div class="service">
+<div><h3>Authentication</h3><p>Account registration and login</p></div>
+<span class="status">Not connected</span>
+</div>
+
+<div class="service">
+<div><h3>Script Hosting</h3><p>Script delivery infrastructure</p></div>
+<span class="status">Not connected</span>
+</div>
+
+<div class="service">
+<div><h3>API</h3><p>Developer API infrastructure</p></div>
+<span class="status">Not connected</span>
+</div>
+</div>
+
+<div class="info" id="checked"></div>
+</main>
+
+<footer>© 2026 VortexAuth. All rights reserved.</footer>
+
+<script>
+document.getElementById("checked").textContent =
+"Page generated: " + new Date().toLocaleString() +
+" · These are informational demo indicators, not live monitoring.";
+</script>
+</body>
+</html>
