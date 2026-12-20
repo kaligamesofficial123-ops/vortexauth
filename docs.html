@@ -1,298 +1,108 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VortexAuth — Documentation</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<title>Documentation | VortexAuth</title>
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-    background: #09080f;
-    color: #eeeaf5;
-    font-family: Inter, sans-serif;
-}
-
-header {
-    height: 72px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 7%;
-    border-bottom: 1px solid #ffffff12;
-    background: #0d0b14;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.logo {
-    font-size: 19px;
-    font-weight: 800;
-}
-
-.logo span { color: #a66bff; }
-
-header a {
-    color: #bda1ec;
-    text-decoration: none;
-    font-size: 12px;
-}
-
-.layout {
-    display: flex;
-    max-width: 1300px;
-    margin: auto;
-}
-
-aside {
-    width: 250px;
-    padding: 35px 22px;
-    border-right: 1px solid #ffffff12;
-    min-height: calc(100vh - 72px);
-    position: sticky;
-    top: 72px;
-    height: calc(100vh - 72px);
-}
-
-aside h4 {
-    color: #70687e;
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    margin: 25px 0 13px;
-}
-
-aside a {
-    display: block;
-    color: #9991a8;
-    text-decoration: none;
-    font-size: 12px;
-    padding: 11px;
-    border-radius: 7px;
-    margin-bottom: 4px;
-}
-
-aside a:hover,
-aside a.active {
-    color: #c9a8ff;
-    background: #873dff18;
-}
-
-main {
-    flex: 1;
-    padding: 55px 65px;
-    max-width: 950px;
-}
-
-.tag {
-    color: #b68aff;
-    font-size: 10px;
-    letter-spacing: 2px;
-    font-weight: 700;
-}
-
-h1 {
-    font-size: 42px;
-    letter-spacing: -2px;
-    margin: 20px 0;
-}
-
-h1 span { color: #a66bff; }
-
-.intro {
-    color: #9991a8;
-    font-size: 14px;
-    line-height: 1.9;
-    max-width: 650px;
-}
-
-hr {
-    border: none;
-    border-top: 1px solid #ffffff12;
-    margin: 35px 0;
-}
-
-article {
-    margin-bottom: 50px;
-    scroll-margin-top: 100px;
-}
-
-h2 {
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-article p {
-    color: #9991a8;
-    font-size: 13px;
-    line-height: 1.9;
-    margin-bottom: 15px;
-}
-
-.code {
-    background: #11101a;
-    border: 1px solid #ffffff15;
-    padding: 20px;
-    border-radius: 10px;
-    overflow-x: auto;
-    color: #c9a8ff;
-    font-family: monospace;
-    font-size: 12px;
-    line-height: 1.8;
-    white-space: pre-wrap;
-}
-
-.note {
-    padding: 16px;
-    background: #873dff12;
-    border-left: 3px solid #934dff;
-    color: #bba4dc;
-    font-size: 12px;
-    line-height: 1.8;
-    border-radius: 5px;
-    margin: 20px 0;
-}
-
-footer {
-    padding: 30px;
-    text-align: center;
-    border-top: 1px solid #ffffff12;
-    color: #777180;
-    font-size: 11px;
-}
-
-@media(max-width: 800px) {
-    aside { display: none; }
-    main { padding: 40px 22px; }
-    h1 { font-size: 34px; }
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090711;color:#eeeaf8;font-family:Arial,sans-serif}
+nav{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #302344;background:#100c19}
+.logo{font-size:23px;font-weight:800;color:#a78bfa;text-decoration:none}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+a{color:#c9c1d8;text-decoration:none}
+a:hover{color:#a78bfa}
+.layout{display:grid;grid-template-columns:250px 1fr;max-width:1200px;margin:auto;gap:45px;padding:45px 25px}
+aside{position:sticky;top:25px;height:max-content;background:#120e1d;border:1px solid #302344;border-radius:14px;padding:25px}
+aside h3{margin-bottom:20px;color:#a78bfa}
+aside a{display:block;padding:10px 0;color:#aaa2ba}
+main{min-width:0}
+.tag{color:#a78bfa;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:42px;margin:15px 0}
+h2{font-size:25px;margin:40px 0 15px}
+p{color:#aaa2ba;line-height:1.8;margin:12px 0}
+article{background:#120e1d;border:1px solid #302344;border-radius:14px;padding:25px;margin:20px 0;scroll-margin-top:25px}
+code{background:#211832;padding:4px 8px;border-radius:5px;color:#c4b5fd}
+.note{border-left:3px solid #8b5cf6;padding:15px;background:#171025;border-radius:5px}
+footer{text-align:center;padding:30px;border-top:1px solid #302344;color:#827991}
+@media(max-width:750px){.layout{grid-template-columns:1fr}aside{position:static}.links{gap:10px}nav{height:auto;padding:20px;gap:15px;flex-wrap:wrap}h1{font-size:34px}}
 </style>
 </head>
-
 <body>
-
-<header>
-    <div class="logo">VORTEX<span>AUTH</span></div>
-    <a href="index.html">← Back to Home</a>
-</header>
+<nav>
+<a class="logo" href="index.html">VortexAuth</a>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="pricing.html">Pricing</a>
+<a href="status.html">Status</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+</div>
+</nav>
 
 <div class="layout">
-
 <aside>
-    <h4>GETTING STARTED</h4>
-    <a href="#introduction" class="active">Introduction</a>
-    <a href="#installation">Installation</a>
-
-    <h4>DEVELOPERS</h4>
-    <a href="#projects">Projects</a>
-    <a href="#authentication">Authentication</a>
-    <a href="#scripts">Script Hosting</a>
-
-    <h4>RESOURCES</h4>
-    <a href="#security">Security</a>
+<h3>DOCUMENTATION</h3>
+<a href="#intro">Introduction</a>
+<a href="#getting-started">Getting Started</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#authentication">Authentication</a>
+<a href="#projects">Projects</a>
+<a href="#api">API Overview</a>
+<a href="#support">Support</a>
 </aside>
 
 <main>
+<span class="tag">VORTEXAUTH DOCS</span>
+<h1>Documentation</h1>
+<p>Welcome to VortexAuth. Explore the platform concept, its planned features, and how its different sections fit together.</p>
 
-<div class="tag">VORTEXAUTH DOCUMENTATION</div>
-
-<h1>Developer <span>Docs.</span></h1>
-
-<p class="intro">
-Welcome to the official VortexAuth documentation.
-Learn how the platform works and explore its developer features.
-</p>
-
-<hr>
-
-<article id="introduction">
-    <h2>Introduction</h2>
-    <p>
-        VortexAuth is a developer-focused authentication and
-        script management platform designed to make project
-        management simple and organized.
-    </p>
-    <div class="note">
-        Documentation version: 1.0.0 — Initial release.
-    </div>
+<article id="intro">
+<h2>01. Introduction</h2>
+<p>VortexAuth is a developer platform concept focused on project organization and authentication workflows.</p>
+<p>This website currently contains frontend demonstrations. Backend services are not connected yet.</p>
 </article>
 
-<article id="installation">
-    <h2>Getting Started</h2>
-    <p>
-        Start by creating a developer workspace. Once the
-        backend is available, you'll be able to register
-        applications and manage their settings.
-    </p>
-    <div class="code">VortexAuth
-├── index.html
-├── dashboard.html
-├── docs.html
-└── README.md</div>
+<article id="getting-started">
+<h2>02. Getting Started</h2>
+<p>Explore the website using the navigation bar. You can visit the dashboard, view the pricing concept, or create a demo account interface.</p>
+<p>Start at <code>index.html</code> and explore the available pages.</p>
 </article>
 
-<article id="projects">
-    <h2>Projects</h2>
-    <p>
-        Projects organize your applications inside your
-        developer workspace. Each project can eventually
-        have its own configuration and script versions.
-    </p>
+<article id="dashboard">
+<h2>03. Dashboard</h2>
+<p>The dashboard is designed to provide a central place for viewing projects and exploring platform features.</p>
+<p>Visit <code>dashboard.html</code> to see the current frontend demonstration.</p>
 </article>
 
 <article id="authentication">
-    <h2>Authentication</h2>
-    <p>
-        Authentication is designed to manage authorized
-        access to applications using a secure backend.
-    </p>
-    <div class="note">
-        API authentication is not yet implemented.
-        Never place private API secrets in frontend HTML.
-    </div>
+<h2>04. Authentication</h2>
+<p>Login and registration pages currently demonstrate the planned user interface.</p>
+<div class="note">Important: Real account creation, password storage, and login verification require a secure backend. These features are not active yet.</div>
 </article>
 
-<article id="scripts">
-    <h2>Script Hosting</h2>
-    <p>
-        The planned script management system will support
-        versioned files, release information and controlled
-        access for authorized projects.
-    </p>
-    <div class="code">Project: ExampleProject
-Version: 1.0.0
-Status: Planned</div>
+<article id="projects">
+<h2>05. Projects</h2>
+<p>The dashboard includes a project interface concept for organizing development projects.</p>
+<p>Persistent project storage will require backend integration.</p>
 </article>
 
-<article id="security">
-    <h2>Security</h2>
-    <p>
-        Keep private credentials on a trusted backend.
-        Validate authentication requests server-side and
-        never rely on frontend-only access controls.
-    </p>
+<article id="api">
+<h2>06. API Overview</h2>
+<p>API access is planned for a future version. No live API endpoint or authentication token service is currently available.</p>
 </article>
 
+<article id="support">
+<h2>07. Support</h2>
+<p>For now, visit the other pages to explore the VortexAuth frontend demonstration.</p>
+<a href="index.html">← Back to Home</a>
+</article>
 </main>
 </div>
 
-<footer>
-    © 2026 VortexAuth. All rights reserved.
-</footer>
-
-<script>
-const links = document.querySelectorAll("aside a");
-
-links.forEach(link => {
-    link.addEventListener("click", () => {
-        links.forEach(item => item.classList.remove("active"));
-        link.classList.add("active");
-    });
-});
-</script>
-
+<footer>© 2026 VortexAuth · Documentation</footer>
 </body>
 </html>
+```
