@@ -1,236 +1,113 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pricing — VortexAuth</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<title>Pricing | VortexAuth</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-
-body{
-    background:#09080f;
-    color:white;
-    font-family:Inter,sans-serif;
-}
-
-nav{
-    height:75px;
-    padding:0 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border-bottom:1px solid #ffffff12;
-}
-
-.logo{font-size:20px;font-weight:900}
-.logo span{color:#a66bff}
-
-nav a{
-    color:#aaa0b8;
-    text-decoration:none;
-    font-size:12px;
-}
-
-.hero{
-    text-align:center;
-    padding:90px 20px 55px;
-}
-
-.tag{
-    color:#b68aff;
-    font-size:10px;
-    letter-spacing:2px;
-}
-
-h1{
-    font-size:clamp(38px,6vw,65px);
-    letter-spacing:-3px;
-    margin:20px 0;
-}
-
-h1 span{color:#a66bff}
-
-.hero p{
-    color:#898398;
-    font-size:13px;
-    line-height:1.8;
-}
-
-.pricing{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-    max-width:1050px;
-    margin:30px auto 110px;
-    padding:0 20px;
-}
-
-.card{
-    background:#100e18;
-    border:1px solid #ffffff15;
-    border-radius:14px;
-    padding:30px;
-    transition:.3s;
-}
-
-.card:hover{transform:translateY(-6px)}
-
-.featured{
-    border-color:#934dff;
-    box-shadow:0 0 40px #873dff15;
-}
-
-.card h3{font-size:16px}
-
-.price{
-    font-size:37px;
-    font-weight:800;
-    margin:22px 0 8px;
-}
-
-.price span{
-    font-size:12px;
-    color:#898398;
-    font-weight:400;
-}
-
-.description{
-    color:#898398;
-    font-size:11px;
-    margin-bottom:25px;
-}
-
-ul{list-style:none}
-
-li{
-    color:#aaa2b7;
-    font-size:12px;
-    padding:11px 0;
-    border-bottom:1px solid #ffffff0b;
-}
-
-li::before{
-    content:"✓";
-    color:#a66bff;
-    margin-right:10px;
-}
-
-button{
-    width:100%;
-    margin-top:28px;
-    padding:13px;
-    border:1px solid #ffffff20;
-    background:#ffffff08;
-    color:white;
-    border-radius:8px;
-    font-weight:700;
-    cursor:pointer;
-}
-
-.featured button{
-    background:#873dff;
-    border:none;
-}
-
-button:hover{opacity:.8}
-
-.notice{
-    color:#898398;
-    text-align:center;
-    font-size:11px;
-    padding:0 20px 60px;
-}
-
-footer{
-    border-top:1px solid #ffffff12;
-    padding:30px;
-    text-align:center;
-    color:#777180;
-    font-size:11px;
-}
-
-@media(max-width:750px){
-    .pricing{grid-template-columns:1fr}
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090711;color:#f5f3ff;font-family:Arial,sans-serif}
+nav{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;background:#100c19;border-bottom:1px solid #302344}
+.logo{font-size:24px;font-weight:800;color:#a78bfa;text-decoration:none}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+a{color:#c9c1d8;text-decoration:none}
+a:hover{color:#a78bfa}
+.hero{text-align:center;padding:85px 20px 45px}
+.tag{color:#a78bfa;font-size:12px;letter-spacing:2px;font-weight:bold}
+h1{font-size:48px;margin:18px 0}
+.hero p{color:#aaa2ba;line-height:1.7;max-width:550px;margin:auto}
+.pricing{max-width:1100px;margin:20px auto 90px;padding:0 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;align-items:stretch}
+.card{background:#120e1d;border:1px solid #302344;border-radius:18px;padding:30px;position:relative}
+.card.featured{border-color:#8b5cf6;box-shadow:0 0 35px #8b5cf622}
+.card h2{font-size:23px;margin-bottom:12px}
+.description{color:#aaa2ba;min-height:45px;line-height:1.6;font-size:14px}
+.price{font-size:40px;font-weight:bold;margin:24px 0 5px}
+.price span{font-size:14px;color:#aaa2ba;font-weight:normal}
+ul{list-style:none;margin:25px 0}
+li{padding:11px 0;border-bottom:1px solid #292039;color:#c9c1d8;font-size:14px}
+li::before{content:"✓";color:#a78bfa;margin-right:10px}
+.btn{display:block;text-align:center;padding:14px;border-radius:9px;background:#211832;color:#fff;font-weight:bold}
+.featured .btn{background:#8b5cf6}
+.btn:hover{opacity:.85}
+.popular{position:absolute;top:-13px;right:20px;background:#8b5cf6;padding:7px 13px;border-radius:20px;font-size:11px;font-weight:bold}
+.notice{max-width:750px;margin:0 auto 70px;padding:20px;border:1px solid #49336b;background:#171025;border-radius:12px;color:#c9c1d8;text-align:center;line-height:1.7}
+footer{text-align:center;padding:28px;border-top:1px solid #302344;color:#827991}
+@media(max-width:600px){h1{font-size:37px}}
 </style>
 </head>
-
 <body>
 
 <nav>
-    <div class="logo">VORTEX<span>AUTH</span></div>
-    <a href="index.html">← Back to Home</a>
+<a class="logo" href="index.html">VortexAuth</a>
+<div class="links">
+<a href="index.html">Home</a>
+<a href="docs.html">Docs</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="status.html">Status</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+</div>
 </nav>
 
-<section class="hero">
-    <div class="tag">SIMPLE & TRANSPARENT</div>
-    <h1>Choose your <span>plan.</span></h1>
-    <p>Flexible plans designed for developers and projects of every size.</p>
-</section>
+<header class="hero">
+<span class="tag">SIMPLE & TRANSPARENT</span>
+<h1>Plans for every builder.</h1>
+<p>Explore the planned VortexAuth subscription tiers. Choose the concept that fits your project.</p>
+</header>
 
-<section class="pricing">
+<div class="pricing">
 
 <div class="card">
-    <h3>Free</h3>
-    <div class="price">$0 <span>/ month</span></div>
-    <p class="description">Perfect for getting started.</p>
-    <ul>
-        <li>1 Project</li>
-        <li>Basic dashboard</li>
-        <li>Documentation access</li>
-        <li>Community support</li>
-    </ul>
-    <button onclick="choosePlan('Free')">Get Started</button>
+<h2>Free</h2>
+<p class="description">For exploring the platform and starting out.</p>
+<div class="price">$0 <span>/ month</span></div>
+<ul>
+<li>Developer dashboard demo</li>
+<li>Project interface</li>
+<li>Documentation access</li>
+<li>Community resources concept</li>
+<li>Basic platform features</li>
+</ul>
+<a class="btn" href="register.html">Get Started</a>
 </div>
 
 <div class="card featured">
-    <h3>Pro</h3>
-    <div class="price">$9 <span>/ month</span></div>
-    <p class="description">For growing developers.</p>
-    <ul>
-        <li>10 Projects</li>
-        <li>Advanced dashboard</li>
-        <li>Script version management</li>
-        <li>Priority support</li>
-    </ul>
-    <button onclick="choosePlan('Pro')">Coming Soon</button>
+<span class="popular">POPULAR CONCEPT</span>
+<h2>Pro</h2>
+<p class="description">For developers who need more room to build.</p>
+<div class="price">$9 <span>/ month</span></div>
+<ul>
+<li>Everything in Free</li>
+<li>Advanced project tools concept</li>
+<li>Expanded dashboard concept</li>
+<li>Priority support concept</li>
+<li>More planned integrations</li>
+</ul>
+<a class="btn" href="register.html">Explore Pro</a>
 </div>
 
 <div class="card">
-    <h3>Enterprise</h3>
-    <div class="price">Custom</div>
-    <p class="description">For larger development teams.</p>
-    <ul>
-        <li>Custom project limits</li>
-        <li>Advanced configuration</li>
-        <li>Team management</li>
-        <li>Dedicated support</li>
-    </ul>
-    <button onclick="choosePlan('Enterprise')">Contact Us</button>
+<h2>Enterprise</h2>
+<p class="description">For teams planning larger projects.</p>
+<div class="price">Custom</div>
+<ul>
+<li>Everything in Pro</li>
+<li>Team management concept</li>
+<li>Custom integrations concept</li>
+<li>Dedicated support concept</li>
+<li>Flexible planned features</li>
+</ul>
+<a class="btn" href="docs.html">Learn More</a>
 </div>
 
-</section>
+</div>
 
 <div class="notice">
-    Pricing is illustrative. Plans and payments are not currently active.
+<strong>Demo pricing:</strong> These plans and prices are illustrative only. Payments, subscriptions, and paid features are not connected or available on this website.
 </div>
 
-<footer>
-    © 2026 VortexAuth. All rights reserved.
-</footer>
-
-<script>
-function choosePlan(plan){
-    if(plan==="Free"){
-        window.location.href="register.html";
-    }else{
-        alert(plan+" plans are coming soon!");
-    }
-}
-</script>
-
+<footer>© 2026 VortexAuth. All rights reserved.</footer>
 </body>
 </html>
+```
