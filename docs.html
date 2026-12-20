@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VortexAuth — Documentation</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #09080f;
+    color: #eeeaf5;
+    font-family: Inter, sans-serif;
+}
+
+header {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    border-bottom: 1px solid #ffffff12;
+    background: #0d0b14;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.logo span { color: #a66bff; }
+
+header a {
+    color: #bda1ec;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.layout {
+    display: flex;
+    max-width: 1300px;
+    margin: auto;
+}
+
+aside {
+    width: 250px;
+    padding: 35px 22px;
+    border-right: 1px solid #ffffff12;
+    min-height: calc(100vh - 72px);
+    position: sticky;
+    top: 72px;
+    height: calc(100vh - 72px);
+}
+
+aside h4 {
+    color: #70687e;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin: 25px 0 13px;
+}
+
+aside a {
+    display: block;
+    color: #9991a8;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 11px;
+    border-radius: 7px;
+    margin-bottom: 4px;
+}
+
+aside a:hover,
+aside a.active {
+    color: #c9a8ff;
+    background: #873dff18;
+}
+
+main {
+    flex: 1;
+    padding: 55px 65px;
+    max-width: 950px;
+}
+
+.tag {
+    color: #b68aff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 42px;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+h1 span { color: #a66bff; }
+
+.intro {
+    color: #9991a8;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ffffff12;
+    margin: 35px 0;
+}
+
+article {
+    margin-bottom: 50px;
+    scroll-margin-top: 100px;
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+article p {
+    color: #9991a8;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.code {
+    background: #11101a;
+    border: 1px solid #ffffff15;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    color: #c9a8ff;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.note {
+    padding: 16px;
+    background: #873dff12;
+    border-left: 3px solid #934dff;
+    color: #bba4dc;
+    font-size: 12px;
+    line-height: 1.8;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+    color: #777180;
+    font-size: 11px;
+}
+
+@media(max-width: 800px) {
+    aside { display: none; }
+    main { padding: 40px 22px; }
+    h1 { font-size: 34px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">VORTEX<span>AUTH</span></div>
+    <a href="index.html">← Back to Home</a>
+</header>
+
+<div class="layout">
+
+<aside>
+    <h4>GETTING STARTED</h4>
+    <a href="#introduction" class="active">Introduction</a>
+    <a href="#installation">Installation</a>
+
+    <h4>DEVELOPERS</h4>
+    <a href="#projects">Projects</a>
+    <a href="#authentication">Authentication</a>
+    <a href="#scripts">Script Hosting</a>
+
+    <h4>RESOURCES</h4>
+    <a href="#security">Security</a>
+</aside>
+
+<main>
+
+<div class="tag">VORTEXAUTH DOCUMENTATION</div>
+
+<h1>Developer <span>Docs.</span></h1>
+
+<p class="intro">
+Welcome to the official VortexAuth documentation.
+Learn how the platform works and explore its developer features.
+</p>
+
+<hr>
+
+<article id="introduction">
+    <h2>Introduction</h2>
+    <p>
+        VortexAuth is a developer-focused authentication and
+        script management platform designed to make project
+        management simple and organized.
+    </p>
+    <div class="note">
+        Documentation version: 1.0.0 — Initial release.
+    </div>
+</article>
+
+<article id="installation">
+    <h2>Getting Started</h2>
+    <p>
+        Start by creating a developer workspace. Once the
+        backend is available, you'll be able to register
+        applications and manage their settings.
+    </p>
+    <div class="code">VortexAuth
+├── index.html
+├── dashboard.html
+├── docs.html
+└── README.md</div>
+</article>
+
+<article id="projects">
+    <h2>Projects</h2>
+    <p>
+        Projects organize your applications inside your
+        developer workspace. Each project can eventually
+        have its own configuration and script versions.
+    </p>
+</article>
+
+<article id="authentication">
+    <h2>Authentication</h2>
+    <p>
+        Authentication is designed to manage authorized
+        access to applications using a secure backend.
+    </p>
+    <div class="note">
+        API authentication is not yet implemented.
+        Never place private API secrets in frontend HTML.
+    </div>
+</article>
+
+<article id="scripts">
+    <h2>Script Hosting</h2>
+    <p>
+        The planned script management system will support
+        versioned files, release information and controlled
+        access for authorized projects.
+    </p>
+    <div class="code">Project: ExampleProject
+Version: 1.0.0
+Status: Planned</div>
+</article>
+
+<article id="security">
+    <h2>Security</h2>
+    <p>
+        Keep private credentials on a trusted backend.
+        Validate authentication requests server-side and
+        never rely on frontend-only access controls.
+    </p>
+</article>
+
+</main>
+</div>
+
+<footer>
+    © 2026 VortexAuth. All rights reserved.
+</footer>
+
+<script>
+const links = document.querySelectorAll("aside a");
+
+links.forEach(link => {
+    link.addEventListener("click", () => {
+        links.forEach(item => item.classList.remove("active"));
+        link.classList.add("active");
+    });
+});
+</script>
+
+</body>
+</html>
